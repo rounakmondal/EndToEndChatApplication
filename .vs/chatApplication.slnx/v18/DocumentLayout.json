@@ -1,0 +1,177 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Tanmay\\source\\repos\\chatApplication\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{96A53020-8804-4D71-9A66-B7F2B41A7D12}|chatApplication\\chatApplication.csproj|c:\\users\\tanmay\\source\\repos\\chatapplication\\chatapplication\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96A53020-8804-4D71-9A66-B7F2B41A7D12}|chatApplication\\chatApplication.csproj|solutionrelative:chatapplication\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96A53020-8804-4D71-9A66-B7F2B41A7D12}|chatApplication\\chatApplication.csproj|c:\\users\\tanmay\\source\\repos\\chatapplication\\chatapplication\\controllers\\chatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96A53020-8804-4D71-9A66-B7F2B41A7D12}|chatApplication\\chatApplication.csproj|solutionrelative:chatapplication\\controllers\\chatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96A53020-8804-4D71-9A66-B7F2B41A7D12}|chatApplication\\chatApplication.csproj|c:\\users\\tanmay\\source\\repos\\chatapplication\\chatapplication\\hubs\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96A53020-8804-4D71-9A66-B7F2B41A7D12}|chatApplication\\chatApplication.csproj|solutionrelative:chatapplication\\hubs\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96A53020-8804-4D71-9A66-B7F2B41A7D12}|chatApplication\\chatApplication.csproj|c:\\users\\tanmay\\source\\repos\\chatapplication\\chatapplication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96A53020-8804-4D71-9A66-B7F2B41A7D12}|chatApplication\\chatApplication.csproj|solutionrelative:chatapplication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96A53020-8804-4D71-9A66-B7F2B41A7D12}|chatApplication\\chatApplication.csproj|c:\\users\\tanmay\\source\\repos\\chatapplication\\chatapplication\\models\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96A53020-8804-4D71-9A66-B7F2B41A7D12}|chatApplication\\chatApplication.csproj|solutionrelative:chatapplication\\models\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96A53020-8804-4D71-9A66-B7F2B41A7D12}|chatApplication\\chatApplication.csproj|c:\\users\\tanmay\\source\\repos\\chatapplication\\chatapplication\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{96A53020-8804-4D71-9A66-B7F2B41A7D12}|chatApplication\\chatApplication.csproj|solutionrelative:chatapplication\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96A53020-8804-4D71-9A66-B7F2B41A7D12}|chatApplication\\chatApplication.csproj|c:\\users\\tanmay\\source\\repos\\chatapplication\\chatapplication\\chatapplication.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{96A53020-8804-4D71-9A66-B7F2B41A7D12}|chatApplication\\chatApplication.csproj|solutionrelative:chatapplication\\chatapplication.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96A53020-8804-4D71-9A66-B7F2B41A7D12}|chatApplication\\chatApplication.csproj|c:\\users\\tanmay\\source\\repos\\chatapplication\\chatapplication\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96A53020-8804-4D71-9A66-B7F2B41A7D12}|chatApplication\\chatApplication.csproj|solutionrelative:chatapplication\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96A53020-8804-4D71-9A66-B7F2B41A7D12}|chatApplication\\chatApplication.csproj|c:\\users\\tanmay\\source\\repos\\chatapplication\\chatapplication\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96A53020-8804-4D71-9A66-B7F2B41A7D12}|chatApplication\\chatApplication.csproj|solutionrelative:chatapplication\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\Tanmay\\source\\repos\\chatApplication\\chatApplication\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "chatApplication\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\Tanmay\\source\\repos\\chatApplication\\chatApplication\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "chatApplication\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAC0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T20:07:28.253Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ChatController.cs",
+              "DocumentMoniker": "C:\\Users\\Tanmay\\source\\repos\\chatApplication\\chatApplication\\Controllers\\ChatController.cs",
+              "RelativeDocumentMoniker": "chatApplication\\Controllers\\ChatController.cs",
+              "ToolTip": "C:\\Users\\Tanmay\\source\\repos\\chatApplication\\chatApplication\\Controllers\\ChatController.cs",
+              "RelativeToolTip": "chatApplication\\Controllers\\ChatController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T19:28:07.792Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ChatHub.cs",
+              "DocumentMoniker": "C:\\Users\\Tanmay\\source\\repos\\chatApplication\\chatApplication\\Hubs\\ChatHub.cs",
+              "RelativeDocumentMoniker": "chatApplication\\Hubs\\ChatHub.cs",
+              "ToolTip": "C:\\Users\\Tanmay\\source\\repos\\chatApplication\\chatApplication\\Hubs\\ChatHub.cs",
+              "RelativeToolTip": "chatApplication\\Hubs\\ChatHub.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T19:25:31.232Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Tanmay\\source\\repos\\chatApplication\\chatApplication\\appsettings.json",
+              "RelativeDocumentMoniker": "chatApplication\\appsettings.json",
+              "ToolTip": "C:\\Users\\Tanmay\\source\\repos\\chatApplication\\chatApplication\\appsettings.json",
+              "RelativeToolTip": "chatApplication\\appsettings.json",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAowA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-07T19:20:43.938Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Message.cs",
+              "DocumentMoniker": "C:\\Users\\Tanmay\\source\\repos\\chatApplication\\chatApplication\\Models\\Message.cs",
+              "RelativeDocumentMoniker": "chatApplication\\Models\\Message.cs",
+              "ToolTip": "C:\\Users\\Tanmay\\source\\repos\\chatApplication\\chatApplication\\Models\\Message.cs",
+              "RelativeToolTip": "chatApplication\\Models\\Message.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T19:19:47.705Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Tanmay\\source\\repos\\chatApplication\\chatApplication\\Models\\User.cs",
+              "RelativeDocumentMoniker": "chatApplication\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\Tanmay\\source\\repos\\chatApplication\\chatApplication\\Models\\User.cs",
+              "RelativeToolTip": "chatApplication\\Models\\User.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAkwAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T19:17:19.969Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "chatApplication",
+              "DocumentMoniker": "C:\\Users\\Tanmay\\source\\repos\\chatApplication\\chatApplication\\chatApplication.csproj",
+              "RelativeDocumentMoniker": "chatApplication\\chatApplication.csproj",
+              "ToolTip": "C:\\Users\\Tanmay\\source\\repos\\chatApplication\\chatApplication\\chatApplication.csproj",
+              "RelativeToolTip": "chatApplication\\chatApplication.csproj",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAgwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-07T19:09:47.06Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Tanmay\\source\\repos\\chatApplication\\chatApplication\\Program.cs",
+              "RelativeDocumentMoniker": "chatApplication\\Program.cs",
+              "ToolTip": "C:\\Users\\Tanmay\\source\\repos\\chatApplication\\chatApplication\\Program.cs",
+              "RelativeToolTip": "chatApplication\\Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAuwCoAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T19:09:13.739Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Tanmay\\source\\repos\\chatApplication\\chatApplication\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "chatApplication\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Tanmay\\source\\repos\\chatApplication\\chatApplication\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "chatApplication\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAgwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T19:18:29.341Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
